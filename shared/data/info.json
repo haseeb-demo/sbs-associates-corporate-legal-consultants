@@ -1,0 +1,185 @@
+{
+  "longitude": 74.32530009999999,
+  "input_id": "8648897b-637f-4b73-aa29-6ba03a77a3c1",
+  "link": "https://www.google.com/maps/place/SBS+%26+ASSOCIATES+Corporate+%26+Legal+Consultants/data=!4m7!3m6!1s0x391905bdb9b09f1f:0x51c81695f564ed81!8m2!3d31.5466396!4d74.3253001!16s%2Fg%2F11fj2sys_v!19sChIJH5-wub0FGTkRge1k9ZUWyFE?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "5892984945737264513",
+  "title": "SBS & ASSOCIATES Corporate & Legal Consultants",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Munir Squire, 11-B Birdwood Road, Jinnah Town, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–7 PM"
+    ],
+    "Monday": [
+      "9 AM–7 PM"
+    ],
+    "Saturday": [
+      "9 AM–7 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–7 PM"
+    ],
+    "Tuesday": [
+      "9 AM–7 PM"
+    ],
+    "Wednesday": [
+      "9 AM–7 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 300 9440236",
+  "plus_code": "G8WG+M4 Lahore, Pakistan",
+  "review_count": 15,
+  "review_rating": 4.9,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 14
+  },
+  "latitude": 31.5466396,
+  "longtitude": 74.32530009999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFQ0_tCavWmf32oJoK7CnRM_Xs0TE5cOEJnFcI1qCf89asMWBswz3PpSICeeZME0rVtyOesvg3SvPHDEldnKHztmqF_R4NtyJUzTPdEyJkIN3Uy6BVt33Fur1Ci0_CLpEEumM=w408-h306-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x391905bdb9b09f1f:0x51c81695f564ed81",
+  "street_view_url": "",
+  "place_id": "ChIJH5-wub0FGTkRge1k9ZUWyFE",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "SBS & ASSOCIATES Corporate & Legal Consultants (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "Jinnah Town",
+    "street": "Munir Squire, 11-B Birdwood Road",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Asad Bukh",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIIwPYfX__9zwp4M_0r1djts_innIXqWE9f-2ZEROkAtLJ33Q=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I called them for consultation. Really professional and easy to talk. Highly recommend!",
+      "Images": null,
+      "When": "7 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tVMlFYTlJMV1k0ZUc5d1QyMXNMV2QwT1hka2JIYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/111660757551541713287/reviews?hl=en-US",
+      "posted_at_unix_micros": 1776085189628356,
+      "updated_at_unix_micros": 1776085189628356,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I called them for consultation. Really professional and easy to talk. Highly recommend!",
+      "text_translated": "",
+      "published_at": "2026-04-13T12:59:49.628356Z"
+    },
+    {
+      "Name": "Saad Ghos",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocL1WnmmdV3lmB8dNgN0ZOCMAddNtuHtoTzzGy9E7902dP-L1A=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "They handled my complicated case very well.",
+      "Images": null,
+      "When": "7 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGUWRXY3dOME56UlcxSk5WZHRWVUpYT1ZCRFNWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102203025385758044104/reviews?hl=en-US",
+      "posted_at_unix_micros": 1776085477261974,
+      "updated_at_unix_micros": 1776085477261974,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "They handled my complicated case very well.",
+      "text_translated": "",
+      "published_at": "2026-04-13T13:04:37.261974Z"
+    },
+    {
+      "Name": "Hassan Qadri",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKYwKIrOzXrBFoN1amNbrx7eWEKYowfhuMGzN-EVBOUTJfIsOo=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Capable professionals in multiple legal dimensions delivering services in one complete enterprise.",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURLdnBiNW13RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102325920365509423683/reviews?hl=en-US",
+      "posted_at_unix_micros": 1620822153809651,
+      "updated_at_unix_micros": 1620824826777938,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Capable professionals in multiple legal dimensions delivering services in one complete enterprise.",
+      "text_translated": "",
+      "published_at": "2021-05-12T12:22:33.809651Z"
+    },
+    {
+      "Name": "bilal subhani",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocI2spwuWTl6BQf1XHXO5jjlwh50WsgGLT240g2dN3_aTvRPcw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "The best service providers in legal matters.",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURLdnJiVFd3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108243707490438011381/reviews?hl=en-US",
+      "posted_at_unix_micros": 1620822520957399,
+      "updated_at_unix_micros": 1620822520957399,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "The best service providers in legal matters.",
+      "text_translated": "",
+      "published_at": "2021-05-12T12:28:40.957399Z"
+    },
+    {
+      "Name": "zainab akram",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWl78fU-E8dLpuXfWpfrl1OYLpRH88LI9tHZ3u4Yko_MGhpHUFU=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Professional and upstanding lawyers.",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURLdnBPUjRBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114118876824237344969/reviews?hl=en-US",
+      "posted_at_unix_micros": 1620829291628444,
+      "updated_at_unix_micros": 1620829291628444,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Professional and upstanding lawyers.",
+      "text_translated": "",
+      "published_at": "2021-05-12T14:21:31.628444Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
